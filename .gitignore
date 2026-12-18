@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+
+# Playwright
+e2e-report/
+test-results/
+
+# Credentials and local artifacts
+.env.*
+!.env.example
+*.log
+.vercel/
